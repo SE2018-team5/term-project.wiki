@@ -6,15 +6,15 @@
 
 ## Team Members
 
-Jinwoo Jeon
+Jinwoo Jeon - Project Leader, Documentation
 
-Hyunjae Lee
+Hyunjae Lee - Unit test using JUnit
 
-Hyunjun Joo
+Hyunjun Joo - Sequence Diagram using star UML
 
-Junyoung Park
+Junyoung Park - Algorithms
 
-Sungjae Kim
+Sungjae Kim - GUI
 
 
 ## Professor
