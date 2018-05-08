@@ -4,7 +4,7 @@
 
 **latest update : 2018-05-08 20:25:00**
 
-## Team Members
+## Team Members and Roles
 
 Jinwoo Jeon - Project Leader, Documentation
 
