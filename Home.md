@@ -1,8 +1,8 @@
 # Simple Merge SRS
 
-version 1.0
+**version 1.0**
 
-latest update : 2018-05-08 20:25:00
+**latest update : 2018-05-08 20:25:00**
 
 ## Team Members
 
