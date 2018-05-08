@@ -6,15 +6,15 @@
 
 ## Team Members and Roles
 
-Jinwoo Jeon - Project Leader, Documentation
+* Jinwoo Jeon - Project Leader, Documentation
 
-Hyunjae Lee - Unit test using JUnit
+* Hyunjae Lee - Unit test using JUnit
 
-Hyunjun Joo - Sequence Diagram using star UML
+* Hyunjun Joo - Sequence Diagram using star UML
 
-Junyoung Park - Algorithms
+* Junyoung Park - Algorithms
 
-Sungjae Kim - GUI
+* Sungjae Kim - GUI
 
 
 ## Professor
