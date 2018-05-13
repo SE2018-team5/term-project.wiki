@@ -1,0 +1,1 @@
+![](https://github.com/SE2018-team5/term-project/blob/master/diagram.jpg)
