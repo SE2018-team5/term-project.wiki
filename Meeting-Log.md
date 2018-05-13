@@ -18,5 +18,9 @@
 * 기본 GUI 작업 - 프로젝트 진행하면서 업데이트 예정
 
 * LCS 알고리즘 공부
+  * http://twinw.tistory.com/126
+
+* github wiki 수정 중...
+
 
 ***
