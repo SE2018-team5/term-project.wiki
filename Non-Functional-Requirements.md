@@ -1,6 +1,5 @@
 ### NR1. Performance
-  * The System shall wait for a user inputs and execute after user gives input to the system. Also, it should perform as 
-  * moderate as there isn’t any error that can cause by user’s activities.  
+  * The System shall wait for a user inputs and execute after user gives input to the system. Also, it should perform as moderate as there isn’t any error that can cause by user’s activities.  
 
 ### NR2. Constraints
   * All code development shall be done with the Java language.
